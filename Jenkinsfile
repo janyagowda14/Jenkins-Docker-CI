@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        REGISTRY = "localhost:5000"
+        REGISTRY = "localhost:5008"
         IMAGE_NAME = "abh-app"
     }
 
@@ -21,13 +21,13 @@ pipeline {
 
         stage('3. Build & Tag Docker Image') {
             steps {
-                bat '"C:/Users/JANYA GOWDA/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe" build -t localhost:5000/abh-app:3 .'
+                bat '"C:/Users/JANYA GOWDA/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe" build -t localhost:5008/abh-app:3 .'
             }
         }
 
         stage('4. Push Image to Registry') {
             steps {
-                bat '"C:/Users/JANYA GOWDA/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe" build -t localhost:5000/abh-app:3 .'
+                bat '"C:/Users/JANYA GOWDA/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe" build -t localhost:5008/abh-app:3 .'
                
             }
         }
